@@ -29,3 +29,7 @@ YOLOv8 | TensorRT | CUDA | OpenCV | PyTorch | C++ | Python
 
 ## Libraries used
 Python | Torch | Pandas | Numpy | SciKit-learn
+## Project Update
+Updated project documentation by Sushma Guriya
+## Project Update
+Updated project documentation by Sushma Guriya (Contributor)
